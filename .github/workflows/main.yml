@@ -22,6 +22,6 @@ jobs:
         run: python -m unittest discover -v
 
       - name: Run test 1
-      working-directory: lab4
-      run: python -m unittest -v test_square.py
+        working-directory: lab4
+        run: python -m unittest -v test_square.py
       
